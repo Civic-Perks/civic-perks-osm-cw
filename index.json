@@ -1,0 +1,38 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "CW",
+  "name": "Cura\u00e7ao"
+ },
+ "at": "2026-12-05T11:49:47Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 3044,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 3044,
+   "bytes": 229271
+  }
+ ],
+ "bytes": 229271,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 394,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 394,
+    "bytes": 28967
+   }
+  ],
+  "bytes": 28967,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-cw",
+ "repositoryOf": 1,
+ "repositoryIndex": 1
+}
