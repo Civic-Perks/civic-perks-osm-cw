@@ -4,8 +4,9 @@ The named places and the cities of **Curaçao** (CW), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 3,044 places in 1 part(s) of this repository
+- 9,308 places in 1 part(s) of this repository
 - 394 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 1,015 transport stops and 40 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 

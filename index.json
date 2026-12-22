@@ -4,36 +4,49 @@
   "iso": "CW",
   "name": "Cura\u00e7ao"
  },
- "at": "2026-12-05T11:49:47Z",
+ "at": "2026-12-22T09:27:56Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 3044,
+ "count": 9308,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 3044,
-   "bytes": 229271
+   "count": 9308,
+   "bytes": 641136,
+   "south": 11.9821,
+   "north": 12.3926
   }
  ],
- "bytes": 229271,
+ "bytes": 641136,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
   "count": 394,
   "parts": [
    {
     "file": "cities/part-0001.json",
     "count": 394,
-    "bytes": 28967
+    "bytes": 28966,
+    "south": 12.0468,
+    "north": 12.3926
    }
   ],
-  "bytes": 28967,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 28966
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-22T09:27:56Z",
+  "count": 1015,
+  "routes": 40,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-cw",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 206
+ "cells": 324
 }

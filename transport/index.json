@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "CW",
+  "name": "Cura\u00e7ao"
+ },
+ "at": "2026-12-22T09:27:56Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 1015,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 1015,
+   "bytes": 122448,
+   "south": 12.0691,
+   "north": 12.3728
+  }
+ ],
+ "bytes": 122448,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 40,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 40,
+    "bytes": 41546
+   }
+  ],
+  "bytes": 41546,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}
